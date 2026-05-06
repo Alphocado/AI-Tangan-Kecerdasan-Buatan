@@ -107,9 +107,3 @@ Halo teman-teman! Ini panduan mudah supaya kalian bisa **merekam gerakan tangan 
 - Jangan ubah nama atau pindahkan CSV / model.
 - Ambil **cukup banyak gerakan untuk setiap label** supaya AI lebih akurat.
 - Kalau ingin buat label baru, cukup jalankan lagi program dan capture label itu. CSV akan ditambahkan.
-
----
-
-Kalau kamu mau, Alph, aku bisa buat **versi README + gambar ilustrasi**: contoh tombol run, posisi tangan di kamera, lokasi CSV, supaya temanmu langsung lihat dan nggak bingung. Ini biasanya sangat membantu untuk pemula total.
-
-Apakah mau aku buat versi itu juga?
